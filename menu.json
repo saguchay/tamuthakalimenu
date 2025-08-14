@@ -1,0 +1,738 @@
+{
+  "Breakfast": [
+    {
+      "id": "break001",
+      "image": "images/milktea.png",
+      "title": "Milk Tea",
+      "shortDescription": "Rich black tea simmered with milk and sugar.",
+      "fullDescription": "A comforting blend of robust black tea, steamed milk, and sugar, offering a classic creamy and sweet beverage.",
+      "features": ["Creamy texture", "Perfectly sweetened", "Freshly brewed tea"],
+      "price": "Rs. 65/-"
+    },
+    {
+      "id": "break002",
+      "image": "images/blacktea.jpg",
+      "title": "Black Tea",
+      "shortDescription": "Enhanced set with additional meat options.",
+      "fullDescription": "Our premium Thakali experience includes all components of the Classic Set plus your choice of chicken, mutton, or fish curry. Served with special mountain herbs tea.",
+      "features": ["Choice of meat curry", "Extra side dishes", "Herbal mountain tea", "Traditional dessert"],
+      "price": "Rs. 50/-"
+    },
+    {
+      "id": "break003",
+      "image": "images/phapar_roti.jpg",
+      "title": "Phapar ko Roti + Aalu Dam",
+      "shortDescription": "Buckwheat flatbread with spicy potato curry.",
+      "fullDescription": "Nutritious buckwheat flatbread served alongside a flavorful and spicy potato curry (Aalu Dam).",
+      "features": ["Gluten-free buckwheat", "Spicy potato curry", "Traditional Nepali staple"],
+      "price": "Rs. 300/-"
+    },
+    {
+      "id": "break004",
+      "image": "images/selroti.png",
+      "title": "Sel Roti + Aalu Dam",
+      "shortDescription": "Sweet rice doughnut with spicy potato curry.",
+      "fullDescription": "Crispy on the outside, soft on the inside traditional Nepali rice doughnuts paired with a hearty and spicy potato curry (Aalu Dam).",
+      "features": ["Homemade sel roti", "Sweet & savory combo", "Authentic pairing"],
+      "price": "Rs. 250/-"
+    },
+    {
+      "id": "break005",
+      "image": "images/kanchenbo.jpg",
+      "title": "Kanchenbo (Buck Wheat Fry)",
+      "shortDescription": "Stir-fried buckwheat noodles/grains with vegetables.",
+      "fullDescription": "A wholesome and nutty stir-fry featuring buckwheat noodles or grains sautéed with fresh seasonal vegetables.",
+      "features": ["Nutritious buckwheat", "Fresh seasonal veggies", "Stir-fried to perfection"],
+      "price": "Rs. 300/-"
+    }
+  ],
+    "Thakali_Khana_set": [
+    {
+      "id": "TK001",
+      "image": "images/thakaliveg.jpg",
+      "title": "Thakali Veg Khana (set)",
+      "shortDescription": " Complete vegetarian Nepali meal set.",
+      "fullDescription": "A satisfying vegetarian thali featuring steamed rice, lentil soup (dal), seasonal vegetable curry (tarkari), spicy pickle (achar), fermented greens (gundruk), curd, and papad.",
+      "features": ["Balanced vegetarian meal", "Homemade pickles", "Fresh seasonal vegetables"],
+      "price": "Rs. 450/-"
+    },
+    {
+      "id": "TK002",
+      "image": "images/thakalichicken.jpg",
+      "title": "Thakali Chicken Khana (set)",
+      "shortDescription": "Complete chicken Nepali meal set.",
+      "fullDescription": "A hearty non-vegetarian thali including steamed rice, dal, seasonal tarkari, chicken curry, achar, gundruk, curd, and papad.",
+      "features":  ["Succulent chicken curry", "Traditional accompaniments", "Complete dining experience"],
+      "price": "Rs. 600/-"
+    },
+    {
+      "id": "TK003",
+      "image": "images/thakalimutton.jpg",
+      "title": "Thakali Mutton Khana (set)",
+      "shortDescription": "Complete mutton Nepali meal set.",
+      "fullDescription": "A robust non-vegetarian thali featuring steamed rice, dal, seasonal tarkari, rich mutton curry, achar, gundruk, curd, and papad.",
+      "features": ["Rich mutton curry", "Authentic Nepali thali", "Flavorful combination"],
+      "price": "Rs. 750/-"
+    },
+    {
+      "id": "TK004",
+      "image": "images/thakalifish.jpg",
+      "title": "Thakali Fish Khana (set)",
+      "shortDescription": "Complete fish Nepali meal set.",
+      "fullDescription": "A flavorful non-vegetarian thali with steamed rice, dal, seasonal tarkari, spiced fish curry, achar, gundruk, curd, and papad.",
+      "features":  ["Fresh fish curry", "Traditional Nepali flavors", "Well-rounded meal"],
+      "price": "Rs. 650/-"
+    }
+  ],
+  "Dhido Set": [
+    {
+      "id": "DS001",
+      "image": "images/dhindo_chicken.jpg",
+      "title": "Chicken Dhindo (set)",
+      "shortDescription": "Chicken curry meal set (Dhindo + curry).",
+      "fullDescription": "A satisfying set meal featuring our signature spiced chicken curry served with Dhido.",
+      "features":  ["Signature chicken curry", "Dhindo", "Simple & delicious"],
+      "price": "Rs. 650/-"
+    },
+     {
+      "id": "DS002",
+      "image": "images/dhindo_ mutton.jpg",
+      "title": "Mutton Dhindo (set)",
+      "shortDescription": "Mutton curry meal set (Dhindo + curry).",
+      "fullDescription": " A hearty set meal of our rich and flavorful mutton curry accompanied by Dhido.",
+      "features": ["Tender mutton curry", "Dhindo", "Comfort food favorite"],
+      "price": "Rs. 800/-"
+    },
+     {
+      "id": "DS003",
+      "image": "images/dhindo_fish.jpg",
+      "title": "Fish Dhindo (set)",
+      "shortDescription": "Fish curry meal set (Dhindo + curry)",
+      "fullDescription": "A delicious set meal consisting of our freshly prepared spiced fish curry served with Dhido.",
+      "features":  ["Fresh fish preparation", "Aromatic spices", "Served with Dhindo"],
+      "price": "Rs. 700/-"
+    },
+    {
+      "id": "DS004",
+      "image": "images/dhindo_veg.jpg",
+      "title": "Veg Dhindo (set)",
+      "shortDescription": "Vegetable curry meal set (Dhindo + curry).",
+      "fullDescription": " A wholesome vegetarian set meal featuring a seasonal mixed vegetable curry served with Dhido.",
+      "features": ["Seasonal vegetables", "Flavorful vegetarian curry", "Served with Dhindo"],
+      "price": "Rs. 500/-"
+    }
+  ],
+  "Chop Suey (Non Veg)": [
+    {
+      "id": "CSNV001",
+      "image": "images/chopsey_ame.jpg",
+      "title": "American Chop Suey",
+      "shortDescription": "Crispy noodles with sweet & tangy sauce.",
+      "fullDescription": "Crispy fried noodles topped with a sweet, tangy, and slightly thick sauce loaded with stir-fried vegetables.",
+      "features":  ["Crunchy noodles", "Sweet & tangy sauce", "Loaded with veggies"],
+      "price": "Rs. 650/-"
+    },
+    {
+      "id": "CSNV002",
+      "image": "images/chopsey_chinese.jpg",
+      "title": "Chinese Chop Suey",
+      "shortDescription": " Crispy noodles with savory brown sauce.",
+      "fullDescription": "Crispy fried noodles served with a savory brown sauce and a mix of stir-fried vegetables and/or meat.",
+      "features": ["Crunchy noodles", "Savory brown sauce", "Stir-fried toppings"],
+      "price": "Rs. 600/-"
+    }
+  ],
+  "Appetizers (Non Veg)": [
+    {
+      "id": "APPNV001",
+      "image": "images/chickenchilly.jpg",
+      "title": "Chicken Chilly",
+      "shortDescription": "Spicy stir-fried chicken with peppers.",
+      "fullDescription": " Tender chicken pieces stir-fried with onions, bell peppers, and green chilies in a spicy, tangy sauce.",
+      "features": ["Spicy & tangy", "Tender chicken", "Fresh bell peppers"],
+      "price": "Rs. 550/-"
+    },
+    {
+      "id": "APPNV002",
+      "image": "images/sizwan.jpg",
+      "title": "Szechuan Chicken Fried",
+      "shortDescription": " Crispy chicken in bold Szechuan sauce.",
+      "fullDescription": "Crispy fried chicken pieces tossed in a fiery, garlicky, and numbing Szechuan peppercorn sauce.",
+      "features": ["Fiery Szechuan flavor", "Crispy chicken", "Bold & aromatic"],
+      "price": "Rs. 550/-"
+    },
+    {
+      "id": "APPNV003",
+      "image": "images/chaewnut.jpg",
+      "title": "Chicken Cashewnut",
+      "shortDescription": " Chicken with cashews in mild sauce.",
+      "fullDescription": "Tender chicken and roasted cashew nuts stir-fried with vegetables in a light, savory, and slightly sweet sauce.",
+      "features":  ["Plump cashew nuts", "Tender chicken", "Mild savory sauce"],
+      "price": "Rs. 750/-"
+    },
+  
+    {
+      "id": "APPNV004",
+      "image": "images/wingssizwan.jpg",
+      "title": "Chicken Wings Szechuan",
+      "shortDescription": "Crispy wings in spicy Szechuan sauce.",
+      "fullDescription": "Crispy fried chicken wings generously coated in a spicy, garlicky, and numbing Szechuan peppercorn sauce.",
+      "features": ["Fiery Szechuan spice", "Crispy chicken wings", "Bold flavor"],
+      "price": "Rs. 550/-"
+    },
+    {
+      "id": "APPNV005",
+      "image": "images/rostporkchilly.jpg",
+      "title": "Rost Pork Chilly ",
+      "shortDescription": "Spicy stir-fried roasted pork.",
+      "fullDescription": " Succulent pieces of roasted pork stir-fried with onions, peppers, and chilies in a spicy, tangy sauce.",
+      "features":  ["Tender roasted pork", "Spicy & tangy sauce", "Fresh vegetables"],
+      "price": "Rs. 600/-"
+    },
+    {
+      "id": "APPNV006",
+      "image": "images/porksalad.jpg",
+      "title": "Cold Pork Salad",
+      "shortDescription": "Chilled sliced pork with vegetables.",
+      "fullDescription": "Crispy swirls of fermented batter deep-fried and soaked in fragrant sugar syrup. Served warm with a sprinkle of nuts. A popular festival sweet across Nepal.",
+      "features":  ["Refreshing & cold", "Tender pork slices", "Crisp fresh veggies"],
+      "price": "Rs. 550/-"
+    },
+    {
+      "id": "APPNV007",
+      "image": "images/cantonstyle.jpg",
+      "title": "Rost Pork Canton Style",
+      "shortDescription": "Roasted pork with sweet Cantonese sauce.",
+      "fullDescription": "Tender roasted pork stir-fried in a classic sweet, savory, and slightly sticky Cantonese-style sauce.",
+      "features": ["Sweet Cantonese sauce", "Succulent roasted pork", "Authentic flavor"],
+      "price": "Rs. 550/-"
+    }
+  ],
+  "Appetizers (Veg)": [
+    
+      {
+    "id": "APPV001",
+    "image": "images/french_fried.jpg",
+    "title": "French Fried",
+    "shortDescription": "Classic golden potato fries.",
+    "fullDescription": "Crispy potato sticks deep-fried to perfection, served with signature dipping sauces.",
+    "features": ["Golden crispy texture", "Perfectly salted", "Served hot"],
+    "price": "Rs. 300/-"
+  },
+  {
+    "id": "APPV002",
+    "image": "images/crispy_potato_chilly.jpg",
+    "title": "Crispy Potato Chilly",
+    "shortDescription": "Spicy fried potato cubes.",
+    "fullDescription": "Crispy potato chunks tossed in tangy chili sauce with bell peppers and oriental spices.",
+    "features": ["Spicy-tangy flavor", "Crunchy texture", "Vegetarian"],
+    "price": "Rs. 350"
+  },
+  {
+    "id": "APPV003",
+    "image": "images/garlic_cucumber.jpg",
+    "title": "Garlic Cucumber",
+    "shortDescription": "Chilled cucumber with garlic dressing.",
+    "fullDescription": "Fresh cucumber slices marinated in garlic-infused dressing with herbs and light seasoning.",
+    "features": ["Refreshing appetizer", "Garlic flavored", "Healthy choice"],
+    "price": "Rs. 300/-"
+  },
+  {
+    "id": "APPV004",
+    "image": "images/mustang_aalu.jpg",
+    "title": "Mustang Aalu",
+    "shortDescription": "Traditional Nepali potato dish.",
+    "fullDescription": "Heritage recipe from Mustang region featuring potatoes cooked with mountain spices and dried ingredients.",
+    "features": ["Authentic recipe", "Mountain spices", "Comfort food"],
+    "price": "Rs. 450/-"
+  },
+  {
+    "id": "APPV005",
+    "image": "images/fried_cashewnut.jpg",
+    "title": "Fried Cashewnut",
+    "shortDescription": "Premium roasted cashews.",
+    "fullDescription": "Select cashew nuts lightly fried in ghee with Himalayan rock salt and subtle spices.",
+    "features": ["Premium nuts", "Crunchy texture", "Rich flavor"],
+    "price": "Rs. 750/-"
+  },
+  {
+    "id": "APPV006",
+    "image": "images/mushroom_chilly.jpg",
+    "title": "Mushroom Chilly",
+    "shortDescription": "Spicy mushroom stir-fry.",
+    "fullDescription": "Fresh mushrooms wok-tossed with chilies, onions, and peppers in savory sauce.",
+    "features": ["Umami flavor", "Spicy kick", "Vegetarian protein"],
+    "price": "Rs. 400/-"
+  },
+  {
+    "id": "APPV007",
+    "image": "images/peanut_sadeko.jpg",
+    "title": "Peanut Sadeko",
+    "shortDescription": "Spiced Nepali-style peanuts.",
+    "fullDescription": "Roasted peanuts mixed with onions, chilies, cilantro and traditional Nepali spices.",
+    "features": ["Traditional sadeko", "Spicy snack", "Crunchy texture"],
+    "price": "Rs. 300/-"
+  },
+  {
+    "id": "APPV008",
+    "image": "images/green_salad.jpg",
+    "title": "Green Salad",
+    "shortDescription": "Fresh vegetable medley.",
+    "fullDescription": "Crisp seasonal vegetables served with choice of dressings and garnishes.",
+    "features": ["Fresh produce", "Healthy option", "Customizable dressing"],
+    "price": "Rs. 300/-"
+  },
+  {
+    "id": "APPV009",
+    "image": "images/nepali_style_salad.jpg",
+    "title": "Nepali Style Salad",
+    "shortDescription": "Traditional Nepali vegetable mix.",
+    "fullDescription": "Authentic combination of grated radish, cucumber, timur and local herbs with lemon dressing.",
+    "features": ["Traditional recipe", "Zesty flavor", "Fresh ingredients"],
+    "price": "Rs. 450/-"
+  },
+  {
+    "id": "APPV010",
+    "image": "images/mixed_veg_cashewnut.jpg",
+    "title": "Mixed Veg Cashewnut",
+    "shortDescription": "Vegetables with cashews.",
+    "fullDescription": "Seasonal vegetables and cashew nuts stir-fried in mild sauce with aromatic spices.",
+    "features": ["Nutty flavor", "Colorful vegetables", "Rich texture"],
+    "price": "Rs. 550/-"
+  },
+  {
+    "id": "APPV011",
+    "image": "images/fruits_salad.jpg",
+    "title": "Fruits Salad",
+    "shortDescription": "Fresh seasonal fruits.",
+    "fullDescription": "Exotic fruit medley served chilled with honey drizzle and optional yogurt topping.",
+    "features": ["Daily fresh cut", "Natural sweetness", "Vitamin-rich"],
+    "price": "Rs. 700/-"
+  }
+  ],
+
+
+  "Soup (Veg)": [
+    {
+    "id": "SOUP001",
+    "image": "images/veg_lung_fung.jpg",
+    "title": "Veg Lung Fung Soup",
+    "shortDescription": "Classic Chinese vegetable soup.",
+    "fullDescription": "A clear broth soup loaded with fresh vegetables, bamboo shoots, and tofu in a light savory seasoning. Named after the legendary dragon-phoenix symbol.",
+    "features": ["Vegetable-packed", "Light broth", "Healthy starter"],
+    "price": "Rs. 300/-"
+  },
+  {
+    "id": "SOUP002",
+    "image": "images/veg_noodles_soup.jpg",
+    "title": "Veg Noodles Soup",
+    "shortDescription": "Hearty noodle vegetable soup.",
+    "fullDescription": "Comforting clear soup with seasonal vegetables and soft noodles, simmered in aromatic vegetable stock with fresh herbs.",
+    "features": ["Noodle-based", "Comfort food", "Herb-infused"],
+    "price": "Rs. 300/-"
+  },
+  {
+    "id": "SOUP003",
+    "image": "images/veg_sour_soup.jpg",
+    "title": "Veg Hot & Sour Soup",
+    "shortDescription": "Spicy-tangy vegetable soup.",
+    "fullDescription": "Signature Indo-Chinese soup featuring tofu and mushrooms in a bold broth balanced with chili heat and tamarind tang.",
+    "features": ["Spicy & sour", "Tofu & mushrooms", "Bold flavors"],
+    "price": "Rs. 300/-"
+  },
+  {
+    "id": "SOUP004",
+    "image": "images/veg_mushroom_soup.jpg",
+    "title": "Veg Mushroom Soup",
+    "shortDescription": "Creamy mushroom broth.",
+    "fullDescription": "Rich velvety soup made from slow-simmered mushrooms, finished with cream and a hint of black pepper.",
+    "features": ["Creamy texture", "Umami flavor", "Comforting warmth"],
+    "price": "Rs. 300/-"
+  }
+
+  ],
+  "Soup (Non Veg)": [
+    {
+    "id": "NSOUP001",
+    "image": "images/hot_and_sour_soup.jpg",
+    "title": "Special Hot & Sour Soup",
+    "shortDescription": "Premium spicy-tangy soup.",
+    "fullDescription": "Enhanced version with exotic mushrooms, bamboo shoots, tofu and premium vegetables in a robust chili-vinegar broth.",
+    "features": ["Extra ingredients", "Bold flavors", "Signature recipe"],
+    "price": "Rs. 400/-"
+  },
+  {
+    "id": "NSOUP002",
+    "image": "images/golden_prawn_soup.jpg",
+    "title": "Golden Prawn Soup",
+    "shortDescription": "Luxurious seafood broth.",
+    "fullDescription": "Rich broth infused with fresh prawns, ginger and spring onions, finished with a golden swirl of egg.",
+    "features": ["Fresh prawns", "Silky texture", "Ginger-infused"],
+    "price": "Rs. 500/-"
+  },
+  {
+    "id": "NSOUP003",
+    "image": "images/chicken_clear_soup.jpg",
+    "title": "Chicken Clear Soup",
+    "shortDescription": "Light aromatic chicken broth.",
+    "fullDescription": "Clear consommé simmered with chicken bones, fresh vegetables and herbs for a clean, comforting flavor.",
+    "features": ["Low-fat option", "Herb-infused", "Digestive"],
+    "price": "Rs. 350/-"
+  },
+  {
+    "id": "NSOUP004",
+    "image": "images/chinese_soup.jpg",
+    "title": "Hot & Sour Soup",
+    "shortDescription": "Classic Indo-Chinese favorite.",
+    "fullDescription": "Traditional preparation with bamboo shoots, mushrooms and tofu in perfectly balanced spicy-sour broth.",
+    "features": ["Balanced seasoning", "Textured ingredients", "Appetizing"],
+    "price": "Rs. 350/-"
+  }
+  ],
+
+  "Sizzler": [
+   {
+    "id": "SIZZ001",
+    "image": "images/chicken_sizzler.jpg",
+    "title": "Chicken Chinese Sizzler",
+    "shortDescription": "Sizzling Chinese-style chicken platter.",
+    "fullDescription": "Marinated chicken wok-tossed with bell peppers, onions, and Chinese sauces, served sizzling on a hot iron plate with fried rice and seasonal vegetables. Accompanied by signature dipping sauces.",
+    "features": [
+      "Dramatic sizzle presentation",
+      "Authentic Chinese flavors",
+      "Complete meal platter",
+      "Customizable spice level"
+    ],
+    "price": "Rs. 750/-"
+    }
+  ],
+  "Rice": [
+    {
+      "id": "FRIED001",
+      "image": "images/chicken_fried_rice.jpg",
+      "title": "Chicken Fried Rice",
+      "shortDescription": "Classic chicken stir-fried rice.",
+      "fullDescription": "Wok-tossed rice with tender chicken pieces, eggs, spring onions, carrots and peas in light soy sauce. Cooked over high heat for authentic smoky flavor.",
+      "features": ["High-heat cooking", "Tender chicken", "Smoky aroma", "Quick meal"],
+      "price": "Rs. 450/-"
+    },
+    {
+      "id": "FRIED002",
+      "image": "images/egg_rice.jpg",
+      "title": "Egg Fried Rice",
+      "shortDescription": "Simple protein-rich rice dish.",
+      "fullDescription": "Fluffy rice stir-fried with scrambled eggs, spring onions, and garden vegetables in light seasoning. Perfect quick meal or side dish.",
+      "features": ["Vegetarian protein", "Light seasoning", "Versatile side", "Quick preparation"],
+      "price": "Rs. 350/-"
+    },
+    {
+      "id": "FRIED003",
+      "image": "images/veg_rice.jpg",
+      "title": "Veg Fried Rice",
+      "shortDescription": "Vegetable-loaded fried rice.",
+      "fullDescription": "Colorful mix of seasonal vegetables wok-fried with rice, garlic and light soy sauce. 100% plant-based comfort food.",
+      "features": ["All-vegetable", "Colorful presentation", "Light soy seasoning", "Vegan option"],
+      "price": "Rs. 300/-"
+    },
+    {
+      "id": "FRIED004",
+      "image": "images/mixed_fried_rice.jpg",
+      "title": "Mixed Fried Rice",
+      "shortDescription": "Premium combination fried rice.",
+      "fullDescription": "Special recipe featuring chicken, prawns, eggs and vegetables wok-tossed with fragrant rice and signature sauces. Our most popular fried rice.",
+      "features": ["Multi-protein", "Signature sauces", "Generous portions", "Complete meal"],
+      "price": "Rs. 500/-"
+    },
+    {
+      "id": "FRIED005",
+      "image": "images/prawn_fried_rice.jpg",
+      "title": "Prawn Fried Rice",
+      "shortDescription": "Seafood specialty fried rice.",
+      "fullDescription": "Premium jumbo prawns stir-fried with jasmine rice, eggs, and exotic vegetables in delicate seafood sauce. Garnished with crispy shallots.",
+      "features": ["Jumbo prawns", "Seafood sauce", "Jasmine rice base", "Gourmet preparation"],
+      "price": "Rs. 700/-"
+    }
+  ],
+   "Noodles": [
+      {
+      "id": "NOOD001",
+      "image": "images/chicken_chowmein.jpg",
+      "title": "Chicken Chowmein",
+      "shortDescription": "Stir-fried noodles with chicken.",
+      "fullDescription": "Wok-tossed egg noodles with tender chicken strips, crisp vegetables, and savory soy-based sauce. Cooked over high heat for authentic smokiness.",
+      "features": ["High-heat wok cooking", "Tender chicken", "Crisp vegetables", "Smoky flavor"],
+      "price": "Rs. 450/-"
+    },
+    {
+      "id": "NOOD002",
+      "image": "images/egg_chowmin.jpg",
+      "title": "Egg Chowmein",
+      "shortDescription": "Protein-rich noodle stir-fry.",
+      "fullDescription": "Golden egg noodles stir-fried with scrambled eggs, fresh bean sprouts, carrots and spring onions in light seasoning. Simple yet satisfying.",
+      "features": ["Vegetarian protein", "Quick preparation", "Light seasoning", "Classic street food"],
+      "price": "Rs. 350/-"
+    },
+    {
+      "id": "NOOD003",
+      "image": "images/veg_chowmein.jpg",
+      "title": "Veg Chowmein",
+      "shortDescription": "Vegetable-loaded noodles.",
+      "fullDescription": "100% plant-based noodles wok-tossed with colorful seasonal vegetables in garlic-soy sauce. Garnished with toasted sesame seeds.",
+      "features": ["All-vegetable", "Garlic-soy sauce", "Toasted sesame garnish", "Vegan adaptable"],
+      "price": "Rs. 300/-"
+    },
+    {
+      "id": "NOOD004",
+      "image": "images/mixed_chowmein.jpg",
+      "title": "Mixed Chowmein",
+      "shortDescription": "Premium combination noodles.",
+      "fullDescription": "Special recipe featuring chicken, prawns, eggs and vegetables stir-fried with egg noodles in signature savory-sweet sauce. Our most popular noodle dish.",
+      "features": ["Multi-protein", "Signature sauce", "Generous portions", "Restaurant favorite"],
+      "price": "Rs. 500/-"
+    }
+  ],
+   "MO MO": [
+  
+  {
+    "id": "MOCH001",
+    "image": "images/steammomo.jpg",
+    "title": "Chicken Steam Momo",
+    "shortDescription": "Traditional steamed chicken dumplings.",
+    "fullDescription": "Delicate chicken-filled dumplings steamed to perfection, served with homemade sesame-tomato chutney.",
+    "features": ["Juicy filling", "Handmade wrappers", "Traditional preparation"],
+    "price": "Rs. 285/-"
+  },
+  {
+    "id": "MOCH002",
+    "image": "images/friedmomo.jpg",
+    "title": "Chicken Chilly Momo",
+    "shortDescription": "Spicy stir-fried chicken momos.",
+    "fullDescription": "Steamed momos wok-tossed with onions, peppers, and spicy chili sauce for a fiery flavor experience.",
+    "features": ["Spicy kick", "Crispy edges", "Saucy coating"],
+    "price": "Rs. 300/-"
+  },
+  {
+    "id": "MOCH003",
+    "image": "images/khothemomo.jpg",
+    "title": "Chicken Khothey Momo",
+    "shortDescription": "Pan-fried chicken momos.",
+    "fullDescription": "Half-steamed, half-fried momos with chicken filling, served sizzling on an iron plate with crispy golden bottoms.",
+    "features": ["Dual texture", "Crispy base", "Sizzling presentation"],
+    "price": "Rs. 300/-"
+  },
+
+
+  {
+    "id": "MOBF001",
+    "image": "images/steammomo.jpg",
+    "title": "Buff Steam Momo",
+    "shortDescription": "Steamed water buffalo dumplings.",
+    "fullDescription": "Traditional Nepali-style dumplings filled with seasoned buff (water buffalo) meat, steamed until tender.",
+    "features": ["Authentic flavor", "Tender filling", "Herb-infused"],
+    "price": "Rs. 350/-"
+  },
+  {
+    "id": "MOBF002",
+    "image": "images/friedmomo.jpg",
+    "title": "Buff Chilly Momo",
+    "shortDescription": "Spicy buffalo momo stir-fry.",
+    "fullDescription": "Buff-filled momos tossed with bell peppers, onions, and spicy schezwan sauce for a fiery Indo-Chinese experience.",
+    "features": ["Bold spices", "Tender buff meat", "Street-food style"],
+    "price": "Rs. 280/-"
+  },
+  {
+    "id": "MOBF003",
+    "image": "images/khothemomo.jpg",
+    "title": "Buff Khothey Momo",
+    "shortDescription": "Crispy-bottom buff dumplings.",
+    "fullDescription": "Half-fried, half-steamed buff momos with golden crust, served with sesame-garlic dipping sauce.",
+    "features": ["Textural contrast", "Rich meat flavor", "Signature khothey style"],
+    "price": "Rs. 300/-"
+  },
+  {
+    "id": "MOBF004",
+    "image": "images/friedmomo.jpg",
+    "title": "Buff Fried Momo",
+    "shortDescription": "Crispy deep-fried buff momos.",
+    "fullDescription": "Golden-fried buff dumplings with crunchy exterior and juicy filling, served with spicy mayo dip.",
+    "features": ["Extra crispy", "Juicy interior", "Perfectly fried"],
+    "price": "Rs. 300/-"
+  },
+
+ 
+  {
+    "id": "MOVG001",
+    "image": "images/steammomo.jpg",
+    "title": "Veg Steam Momo",
+    "shortDescription": "Vegetable steamed dumplings.",
+    "fullDescription": "Freshly made dumplings filled with seasonal vegetables and herbs, steamed to perfection.",
+    "features": ["100% plant-based", "Garden-fresh veggies", "Light and healthy"],
+    "price": "Rs. 350"
+  },
+  {
+    "id": "MOVG002",
+    "image": "images/friedmomo.jpg",
+    "title": "Veg Chilly Momo",
+    "shortDescription": "Spicy vegetable momo stir-fry.",
+    "fullDescription": "Vegetable momos wok-tossed with chili garlic sauce, bell peppers, and spring onions.",
+    "features": ["Vegan adaptable", "Fiery flavor", "Colorful vegetables"],
+    "price": "Rs. 250"
+  },
+  {
+    "id": "MOVG003",
+    "image": "images/khothemomo.jpg",
+    "title": "Veg Khothey Momo",
+    "shortDescription": "Pan-seared vegetable dumplings.",
+    "fullDescription": "Vegetable-filled momos with crispy golden bottoms and steamed tops, served with tomato chutney.",
+    "features": ["Crisp-tender", "Caramelized base", "Textured bite"],
+    "price": "Rs. 280"
+  },
+  {
+    "id": "MOVG004",
+    "image": "images/friedmomo.jpg",
+    "title": "Veg Fried Momo",
+    "shortDescription": "Crispy vegetable dumplings.",
+    "fullDescription": "Deep-fried vegetable momos with crunchy exterior and savory vegetable filling, served with tangy dipping sauce.",
+    "features": ["Golden brown", "Satisfying crunch", "Party favorite"],
+    "price": "Rs. 280"
+  }
+  ],
+   "Buff Sukuti": [
+    {
+    "id": "SUKU001",
+    "image": "images/sukuti01.jpg",
+    "title": "Sukuti Sadeko",
+    "shortDescription": "Spiced dried meat salad.",
+    "fullDescription": "Traditional Nepali preparation of sun-dried meat (buff or goat) tossed with onions, tomatoes, green chilies, and aromatic spices. Served at room temperature to enhance flavors.",
+    "features": [
+      "Authentic Nepali recipe",
+      "Spicy-tangy seasoning",
+      "Chewy texture",
+      "Great with beverages"
+    ],
+    "price": "Rs. 500/-"
+  },
+  {
+    "id": "SUKU002",
+    "image": "images/sukuti02.jpg",
+    "title": "Fried Sukuti",
+    "shortDescription": "Crispy deep-fried dried meat.",
+    "fullDescription": "Premium quality sukuti (dried meat) deep-fried to crispy perfection, served with timur (Sichuan pepper) salt and fresh lime wedges. Garnished with fried garlic and chili threads.",
+    "features": [
+      "Extra crispy texture",
+      "Gourmet presentation",
+      "Intense meat flavor",
+      "Sichuan pepper seasoning"
+    ],
+    "price": "Rs. 550/-"
+  }
+  ],
+     "Khaja Set": [
+      {
+    "id": "KHAJ001",
+    "image": "images/khajaset01.jpg",
+    "title": "Chicken Khaja Set",
+    "shortDescription": "Traditional chicken snack platter.",
+    "fullDescription": "Authentic Nepali snack assortment featuring chicken sukuti (dried meat), beaten rice (chiura), black soybeans, potato pickle, and spicy tomato achar. Served on a traditional leaf plate.",
+    "features": [
+      "Balanced flavors",
+      "Traditional presentation",
+      "Protein-rich",
+      "Cultural experience"
+    ],
+    "price": "Rs. 400/-"
+  },
+  {
+    "id": "KHAJ002",
+    "image": "images/khajaset02.jpg",
+    "title": "Mutton Khaja Set",
+    "shortDescription": "Premium mutton snack selection.",
+    "fullDescription": "Luxury platter with spiced mutton sukuti, golden-fried goat meat chunks, special grain mix (satu), ginger-turmeric pickle, and roasted soybean chutney. Garnished with fresh greens.",
+    "features": [
+      "Premium ingredients",
+      "Gourmet preparation",
+      "Rich meat flavors",
+      "Festive presentation"
+    ],
+    "price": "Rs. 600/-"
+  },
+  {
+    "id": "KHAJ003",
+    "image": "images/khajaset03.jpg",
+    "title": "Buff Khaja Set",
+    "shortDescription": "Water buffalo specialty platter.",
+    "fullDescription": "Traditional Newari-style snack set featuring buff sukuti, beaten rice, spicy potato salad (aloo sadeko), fermented soybean (kinema), and juju dhau (king curd).",
+    "features": [
+      "Newari heritage",
+      "Fermented specialties",
+      "Textural variety",
+      "Balanced heat"
+    ],
+    "price": "Rs. 500/-"
+  },
+  {
+    "id": "KHAJ004",
+    "image": "images/khajaset04.jpg",
+    "title": "Veg Khaja Set",
+    "shortDescription": "Vegetarian traditional snacks.",
+    "fullDescription": "Plant-based platter with crispy lentil patties (bara), roasted soybeans, spiced potato cubes, tomato-cucumber relish, and sweet jaggery bites. Served with mint-coriander chutney.",
+    "features": [
+      "100% vegetarian",
+      "Protein-packed",
+      "Flavorful chutneys",
+      "Light and satisfying"
+    ],
+    "price": "Rs. 300/-"
+  }
+  ],
+
+  "Curry": [
+     {
+    "id": "CUR001",
+    "image": "images/muttoncurry.jpg",
+    "title": "Mutton Curry",
+    "shortDescription": "Rich mutton curry with traditional spices.",
+    "fullDescription": "Tender mutton pieces slow-cooked in aromatic gravy with Nepali spices, onions, tomatoes, and ginger-garlic paste. Served with steamed rice.",
+    "features": ["Bone-in pieces", "Slow-cooked", "Rich gravy", "Traditional spices"],
+    "price": "Half - Rs. 250/- | Full - Rs. 400/- "
+  },
+  {
+    "id": "CUR002",
+    "image": "images/chickencurry.jpg",
+    "title": "Chicken Curry",
+    "shortDescription": "Classic chicken curry in onion-tomato gravy.",
+    "fullDescription": "Juicy chicken pieces cooked in flavorful gravy with turmeric, coriander, and cumin. Balanced spices for everyday enjoyment.",
+    "features": ["Boneless option", "Mild spices", "Comfort food", "Family favorite"],
+    "price": "Half - Rs. 250/- | Full - Rs. 400/- "
+  },
+  {
+    "id": "CUR003",
+    "image": "images/fishcurry.jpg",
+    "title": "Fish Curry",
+    "shortDescription": "Tangy river fish curry with regional spices.",
+    "fullDescription": "Fresh fish simmered in light gravy with mustard seeds, fenugreek, and tamarind. Traditional recipe from Nepal's Terai region.",
+    "features": ["River fish", "Tangy profile", "Light gravy", "Digestible"],
+    "price": "Half - Rs. 250/- | Full - Rs. 400/- "
+  },
+  {
+    "id": "CUR004",
+    "image": "images/vegcurry.jpg",
+    "title": "Mix Veg Curry",
+    "shortDescription": "Seasonal vegetables in light tomato gravy.",
+    "fullDescription": "Colorful mix of fresh vegetables cooked in mildly spiced tomato-based gravy. 100% plant-based comfort food.",
+    "features": ["Daily fresh veggies", "Vegan-friendly", "Healthy choice", "Gluten-free"],
+    "price": "Half - Rs. 250/- | Full - Rs. 400/- "
+  },
+  {
+    "id": "CUR005",
+    "image": "images/muttercurry.jpg",
+    "title": "Mutter Paneer",
+    "shortDescription": "Peas and cheese in creamy tomato gravy.",
+    "fullDescription": "Homemade paneer cubes and green peas in rich, creamy tomato gravy with kasuri methi (dried fenugreek leaves).",
+    "features": ["Creamy texture", "Homemade paneer", "Restaurant-style", "Festive favorite"],
+    "price": "Half - Rs. 250/- | Full - Rs. 400/- "
+    
+    
+  }
+  ]
+}
